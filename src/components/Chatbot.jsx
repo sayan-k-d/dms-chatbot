@@ -121,7 +121,7 @@ function ChatBot() {
           <textarea
             value={input}
             onChange={(e) => setInput(e.target.value)}
-            placeholder="Ask something about Confitech services..."
+            placeholder="Ask something about DMS..."
           />
         </div>
 
